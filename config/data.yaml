@@ -1,0 +1,13 @@
+path: "models/model_rat_centre_pose2"
+train: train/images
+val: val/images
+
+kpt_shape: [1, 3]
+flip_idx: [0]
+
+names:
+  0: "rat"
+
+kpt_names:
+  0:
+    - "rat_centre"

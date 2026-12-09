@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+models/
+runs/
+outputs/
+*.pt
+*.mp4
+*.avi
+*.log

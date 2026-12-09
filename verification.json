@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-09",
+  "python": "3.12.13",
+  "checks": [
+    {
+      "input": "rat_location_data/scheduled/2024/day_8/EPM_day_8_241129_video_2.csv",
+      "rows": 1000,
+      "real_fps": 12.0,
+      "smoothing": "exact match",
+      "stopping": "exact match"
+    },
+    {
+      "input": "rat_location_data/scheduled/2025/day_4/EPM_day_4_250815_video_3.csv",
+      "rows": 1000,
+      "real_fps": 25.0,
+      "smoothing": "exact match",
+      "stopping": "exact match"
+    },
+    {
+      "input": "examples/coordinates.csv",
+      "rows": 180,
+      "cli": "exact match to original functions",
+      "bouts": 2,
+      "overwrite_protection": "passed"
+    },
+    {
+      "script": "training_pose.py",
+      "executable_ast": "unchanged"
+    },
+    {
+      "script": "splitting_pose_to_train_val.py",
+      "executable_ast": "unchanged"
+    }
+  ],
+  "syntax": "all scripts passed",
+  "training_split": {
+    "train": 219,
+    "val": 55
+  },
+  "limitations": "No training rerun; no independent accuracy validation. Real-data comparisons cover two 1000-row inputs, not the entire dataset.",
+  "csv_checks": [
+    "automatic_12fps_timing",
+    "explicit_12fps_timing",
+    "conflicting_timing_rejected",
+    "clock_metadata",
+    "clock_override",
+    "all_missing",
+    "frame_gap",
+    "mixed_trial_rejected",
+    "invalid_frame_rejected",
+    "invalid_detection_rejected"
+  ],
+  "lint": "ruff check passed"
+}

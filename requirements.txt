@@ -1,0 +1,5 @@
+# Install a CUDA-compatible PyTorch build before this file for GPU training.
+# Ultralytics version recorded for the selected study run:
+ultralytics==8.4.115
+numpy
+Pillow

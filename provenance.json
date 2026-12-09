@@ -1,0 +1,141 @@
+{
+  "description": "Current source files traced to the selected training run and final analysis. Historical script versions are not inferred.",
+  "sources": [
+    {
+      "source": "scripts/training_pose.py",
+      "destination": "scripts/training_pose.py",
+      "source_sha256": "a1edbeff0f055c3682606bee7764ddf090cb29476d3da6b0614deb4858fb522e",
+      "mode": "complete script; examples shortened and formatting tidied; executable code unchanged"
+    },
+    {
+      "source": "scripts/splitting_pose_to_train_val.py",
+      "destination": "scripts/splitting_pose_to_train_val.py",
+      "source_sha256": "aa7dd0fe1bf135d3deb0dcb26d639eae10eabb37d859cf8d626291f0fb1776f0",
+      "mode": "complete script; examples shortened and formatting tidied; executable code unchanged"
+    },
+    {
+      "source": "scripts/heros_path_pose_smoothed.py",
+      "symbol": "gaussian_smooth",
+      "source_lines": [
+        471,
+        491
+      ],
+      "destination": "scripts/gaussian_filter.py",
+      "sha256": "0cdce61090a3f404e91623532843d43e2b4b44505a4e22474eafe233613fb7b9",
+      "mode": "function extracted and reformatted; calculation unchanged"
+    },
+    {
+      "source": "scripts/add_scheduled_smoothed_coordinates.py",
+      "symbol": "window_samples",
+      "source_lines": [
+        49,
+        52
+      ],
+      "destination": "scripts/smoothing.py",
+      "sha256": "92b98b515d1808754670654a262a7158096a5d2c8b7f1d6814dc2a9bbdd7e2ab",
+      "mode": "function extracted and reformatted; calculation unchanged"
+    },
+    {
+      "source": "scripts/add_scheduled_smoothed_coordinates.py",
+      "symbol": "smooth_block",
+      "source_lines": [
+        55,
+        76
+      ],
+      "destination": "scripts/smoothing.py",
+      "sha256": "2b5bea4a51143c12bdbe2f3ba82468567df8e703fa97b1f359fa98ba7217eb8c",
+      "mode": "function extracted and reformatted; calculation unchanged"
+    },
+    {
+      "source": "scripts/add_scheduled_smoothed_coordinates.py",
+      "symbol": "smooth_rows",
+      "source_lines": [
+        79,
+        97
+      ],
+      "destination": "scripts/smoothing.py",
+      "sha256": "e9089a34d62d139ee32dcf11c0c0489602f1c6fbb873f572f237446681b76bc1",
+      "mode": "function extracted and reformatted; calculation unchanged"
+    },
+    {
+      "source": "scripts/stationary_logic.py",
+      "symbol": "continuous_freeze",
+      "source_lines": [
+        8,
+        68
+      ],
+      "destination": "scripts/stationary_logic.py",
+      "sha256": "66e4c711816749d145a99fe7d57ee59fedd823f60e1a365b64151eb1373a8703",
+      "mode": "function extracted and reformatted; calculation unchanged"
+    },
+    {
+      "source": "scripts/stationary_logic.py",
+      "symbol": "local_drift_bouts",
+      "source_lines": [
+        102,
+        150
+      ],
+      "destination": "scripts/stationary_logic.py",
+      "sha256": "50ffdb01d65fd4083bcc696ea9f5efbfaf795fc4e19be38a8dc6492c4d3f9a1d",
+      "mode": "function extracted and reformatted; calculation unchanged"
+    },
+    {
+      "source": "scripts/build_clean_epm_data.py",
+      "symbol": "stationary_path",
+      "source_lines": [
+        79,
+        94
+      ],
+      "destination": "scripts/stopping.py",
+      "sha256": "8138fb68234a2488331836c9d6fd036312fed4b353a3e2f3675130f043724cde",
+      "mode": "function extracted and reformatted; calculation unchanged"
+    },
+    {
+      "source": "scripts/build_clean_epm_data.py",
+      "symbol": "STOP",
+      "destination": "scripts/stopping.py",
+      "mode": "settings extracted and reformatted; values unchanged",
+      "sha256": "80fb1d5e8db3f1ffdb8e44944b9702c497cab0136ed6f58997fd6cee2e87aac2"
+    },
+    {
+      "source": "runs/pose/rat_centre_pose-3/args.yaml",
+      "destination": "training_records/args.yaml",
+      "mode": "record; project root removed from paths"
+    },
+    {
+      "source": "models/model_rat_centre_pose2/split_manifest.csv",
+      "destination": "training_records/split_manifest.csv",
+      "mode": "record; project root removed from paths"
+    },
+    {
+      "source": "models/model_rat_centre_pose2/data.yaml",
+      "destination": "config/data.yaml",
+      "mode": "record; project root removed from paths"
+    },
+    {
+      "source": "runs/pose/rat_centre_pose-3/results.csv",
+      "destination": "training_records/results.csv",
+      "mode": "unchanged record"
+    }
+  ],
+  "checkpoint": "runs/pose/rat_centre_pose-3/weights/best.pt",
+  "checkpoint_sha256": "dba8c04a95ee8fc40608c91b7cb9fd9468dcd93078dbf2f0de7afabf296cd544",
+  "packaged_file_sha256": {
+    ".gitignore": "489890d0cec4b120d7762e372c5ff30585f93f772cf91bc2dee3721ff8ca6297",
+    "README.md": "78278314dc6fde63378a2bc4d6ce0acc2dc372b096ec6840bf5c50d127afd72f",
+    "config/data.yaml": "617eece0e53700b12cd2bccb82122b548718cb5f26a69663ca4c47da4dff9c91",
+    "examples/coordinates.csv": "88aaebb61100e73581ffa9114b5245edade64cb500f9381c53c80c0fea12aee8",
+    "requirements.txt": "cfb5327b24d6353961715aba0717fa83f8aa79360e4190bb1cebec1acac69c1f",
+    "scripts/gaussian_filter.py": "d2f0b8cff2dc1368427220a94b0f2cfdd25df21bb9bd26e080c51c22d8c9edbf",
+    "scripts/process_coordinates.py": "9ddb2bc681dd5cee824a76b1fbb9bd12146a228249387c0ff6980d41197654a8",
+    "scripts/smoothing.py": "d0f8d794a064e4df26a1a897c8bfed0ca39674bcbf9512f925e67cdbdd73ef69",
+    "scripts/splitting_pose_to_train_val.py": "2c6311093a9659c9d3c9ec866a1af4e01a03d91bf787f6e657adc6618aac246a",
+    "scripts/stationary_logic.py": "ab0ac3fd2d5cfd4da16ae66e4c5d825ff380ebd95aad1abe438dcb67909cae5d",
+    "scripts/stopping.py": "11f6cfda1f050a488fd1b599139cd09a3c95e96dd55111233f3129b07efceec5",
+    "scripts/training_pose.py": "0461895b76a13e9d1cf808ed48ddc2e02b5064c29359c6cd3388321c894fd2a1",
+    "training_records/args.yaml": "f7d1e3d891ef3ef94371408dc640594d16f6d92d6f5cc98592bcc3fe41bec637",
+    "training_records/results.csv": "6ce7305ba9b53c7abee7cb36ce2bd70e69814e1132782477d62b0e4d4f7b3bab",
+    "training_records/split_manifest.csv": "7271d8c642e65bed3ce153caff048c89b5ef2a3906d4214788ca4e23349d19d6",
+    "verification.json": "8fc18b76c1790c3c818ca1c083dbc6bba76441af91b9297017374beb89c4639c"
+  }
+}
